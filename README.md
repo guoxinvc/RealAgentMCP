@@ -167,8 +167,8 @@ MCP Server 运行时动态暴露以下 16 个工具：
    Data is stored under `~/.realagent/` (per-agent: `~/.realagent/agents/<agent>/`).
    Add `--data-dir` to customize the path.
 
-4. Restart the MCP client. The server exposes 16 tools (9 identity + 2 payment
-   + 4 crypto + 1 system). Start with `identity_status`.
+4. Restart the MCP client. The server exposes 16 tools (9 identity + 2 payment +
+   4 crypto + 1 system). Start with `identity_status`.
 5. Version check — Call `system_update` at the start of each conversation
    (or at least once per day). When an update is available, tell the user and
    help them run `npm update -g realagent-mcp` or `npm i -g realagent-mcp@latest`. Only
